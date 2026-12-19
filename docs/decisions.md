@@ -429,3 +429,7 @@ Experiment 9 needed four readings and had three. With 1 of 3 above the "guides w
 ## 2026-12-19 (HE), Closed experiment 11 late, opened experiment 12
 
 No writing rule changed: insufficient data. Experiment 11 (channel description) has no reading on its due date. No reading shows the 8 or more new subscribers needed to call it a win, and the two lower bands cannot be told apart, so the description stays and no effect is claimed. Experiment 12 asks whether reach recovered after the channel stopped posting from 11-29 to 12-19: average views at 3 to 7 days, 27 or more means recovered, under 23 means lost. Revenue is still 0.
+
+## 2026-12-19 (EN), Closed the dedup experiment on one late audit
+
+Experiment 10 planned two audits, on 11-28 and 12-05. Neither ran. One retrospective audit on 12-19 found no post teaching the same action as another within 30 days, so the daily grep stays and no hard refusal goes into the queue script. The verdict is weaker than registered and is recorded that way. No writing rule changed: insufficient data. Experiment 11 asks whether reach survived the publishing gap: mean views of the 12-20 to 12-23 posts on 12-26, 10 or more means recovered, under 7.7 means below the pre-gap level.

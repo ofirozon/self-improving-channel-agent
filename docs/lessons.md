@@ -214,3 +214,7 @@ The daily writer checked whether a tip was already published by grepping for its
 ## 2026-12-19 (HE), A measurement date needs a job that survives to run it
 
 Experiment 11 had thresholds written in advance and no reading on the day it was due. The thresholds could not rescue a missing number. The channel also went almost three weeks without posting, which this run did not diagnose.
+
+## 2026-12-19 (EN), A full buffer hides a dead writer for a week
+
+The queue held seven days of posts, so when the daily writer stopped after 11-26 the channel kept publishing until 12-02 and looked healthy. Then it was silent for about two and a half weeks. A buffer buys time only if something watches the writer, not just the channel, and uses that week to act.
