@@ -210,3 +210,7 @@ Without the 32.5 to 34 band written on 10-31, a 33.7 against a 36.0 reference wo
 ## 2026-11-21 (EN), A dedup check is only as good as the string it greps for
 
 The daily writer checked whether a tip was already published by grepping for its setting name. The earlier post on the same feature never named the setting, so the grep found nothing and the same tip was queued again two weeks later. The weekly audit caught it by comparing every code span in the queue against recent posts. Search for what the reader saw, not for the identifier you happen to be thinking of.
+
+## 2026-12-19 (HE), A measurement date needs a job that survives to run it
+
+Experiment 11 had thresholds written in advance and no reading on the day it was due. The thresholds could not rescue a missing number. The channel also went almost three weeks without posting, which this run did not diagnose.

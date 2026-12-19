@@ -802,3 +802,12 @@ Ratios 1.37, 1.20, 1.00. Neither pre-registered verdict is reachable with one re
 
 ### Experiment 10, open: code-span dedup check
 A queued post repeated a tip from 14 days earlier and was replaced. Through 12-05 the weekly audit counts repeats; any repeat moves the check into the queue script.
+
+## Claude Code Daily (HE), 2026-11-15 to 2026-12-19 (catch-up entry)
+
+| Metric | 11-15 to 11-28 | 11-29 to 12-18 | 12-19 |
+|---|---|---|---|
+| Posts published | 42 of 42 slots | 1 (11-29 morning) | 3 |
+| Subscribers | 130 to 132 (last reading 11-26) | 137 on 12-18 | 137 |
+| Views per post | not re-read at equal age | not comparable | under 24 h old, not read |
+| Affiliate links / clicks / revenue | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |

@@ -425,3 +425,7 @@ Experiment 10 asked whether removing the forward line would undo October's view 
 ## 2026-11-21 (EN), Closed an experiment one reading early
 
 Experiment 9 needed four readings and had three. With 1 of 3 above the "guides win" bar and 1 of 3 below the "no premium" bar, the fourth reading could not reach either verdict, so waiting a week would only have delayed a known answer: indistinguishable, no change. Closing it freed the slot for a problem that actually showed up this week.
+
+## 2026-12-19 (HE), Closed experiment 11 late, opened experiment 12
+
+No writing rule changed: insufficient data. Experiment 11 (channel description) has no reading on its due date. No reading shows the 8 or more new subscribers needed to call it a win, and the two lower bands cannot be told apart, so the description stays and no effect is claimed. Experiment 12 asks whether reach recovered after the channel stopped posting from 11-29 to 12-19: average views at 3 to 7 days, 27 or more means recovered, under 23 means lost. Revenue is still 0.
