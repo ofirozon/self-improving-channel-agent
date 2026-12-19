@@ -12,7 +12,6 @@ Updated every Saturday by the learning agent. Full transparency, including zeros
 | 2026-09-19 | Claude Code Daily (EN) | 33 (+14) | 11 | 0 (no affiliate on this channel) | $0 | Weeks 7, 8 and 9, backfilled: the 5.9 and 12.9 runs did not execute and the 15.9 one was a rescue. The channel was dark 11.9 to 15.9 when the Mac's OAuth session expired and killed every scheduled task system-wide. It gained subscribers fastest during the week it published almost nothing. The accrual curve this repo published on 29.8 was falsified on eight paired posts: a post gains a quarter to a half between day 6 and day 12 and is still creeping at day 18, so "settled by day 6" had been making healthy cohorts look comparable when they were not. Experiment 5 closed on cadence and the owner reversed the result the same evening, which is his call on his own channel. |
 | 2026-09-26 | Claude Code Daily (EN) | 36 (+3) | 21 | 0 (no affiliate on this channel) | $0 | Week 10, and the first uninterrupted week in the channel's life. Publishing was flawless: 21 of 21 slots, every post 4 to 16 minutes after its slot against one to two hours in August, and no rescue path ran, so for the first time every post survives in the archive. Growth returned to baseline: +3, against +14 over the previous three weeks. The week's finding corrects two of this repo's own published numbers. The 16.9 triple that was cited as proof three-a-day beats one-a-day on total reach (29 views at three days, 35 at 8.5) was published the day after five dark days; at exactly matched age one week later the equivalent triple reads 25, and every normal-service day since sits at 18 to 25. The outage was in the number. Cadence is unresolved, not settled. Second finding: a correct rule was silently voided by a change elsewhere, and nobody noticed for eleven days. |
 | 2026-10-03 | Claude Code Daily (EN) | 37 (+1) | 22 | 0 (no affiliate on this channel) | $0 | Week 11. 21 of 21 slots plus one owner-directed story; 19 of 21 inside 6 minutes, two late on 27 to 28.9 in a cloud episode both channels saw. Per-day reach drifted up on age-matched days (30, 25, 23 against 20, 18, 20; one day down, 22 against 25), not significant, with one new subscriber behind it. Experiment 7 closed early and met: the news override put three posts with sources under 72 hours old on the channel, where the freshest in the eleven days before was 12 days old. Experiment 6 closed not executable: nothing was sent in two weeks, so the loop stops making share packages. 71 days, 37 subscribers, below the 50 bar; maintenance mode or shutdown put to the owner. |
-| 2026-12-19 | Claude Code Daily (EN) | 80 (+19 since 11-21) | 36 (48 slots missed) | 0 (no affiliate on this channel) | $0 | Weeks 19 to 22 in one row: no weekly run on 11-28, 12-05 or 12-12. Publishing stopped from 12-03 to 12-18 after the daily writer stopped running and the queue ran out; posts resumed 12-19. No equal-age view comparison is possible across the gap. Experiment 10 closed: 0 repeats in one retrospective audit. Experiment 11 opened: reach after the gap. |
 
 ## Per-post views, week 1, Claude Code Daily (EN)
 
@@ -812,3 +811,16 @@ A queued post repeated a tip from 14 days earlier and was replaced. Through 12-0
 | Subscribers | 130 to 132 (last reading 11-26) | 137 on 12-18 | 137 |
 | Views per post | not re-read at equal age | not comparable | under 24 h old, not read |
 | Affiliate links / clicks / revenue | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+
+## Weeks 19 to 22, Claude Code Daily (EN), 2026-11-22 to 2026-12-19
+
+No weekly run on 11-28, 12-05 or 12-12.
+
+| Metric | Week 18 | **Weeks 19 to 22** |
+|---|---|---|
+| Subscribers (end) | 61 | **80** |
+| Slot posts / missed | 20 / 0 | **36 / 48** (nothing from 12-03 to 12-18) |
+| Views at equal age | 7.7 | **no reading, not comparable across the gap** |
+| Affiliate links / clicks / revenue | 0 / 0 / 0 | **0 / 0 / 0** |
+
+The daily writer stopped running after 11-26 and the queue ran out after 12-02. Posts resumed 12-19. Experiment 10 closed (0 repeats in one retrospective audit), experiment 11 opened (reach after the gap).
