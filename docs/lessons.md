@@ -218,3 +218,7 @@ Experiment 11 had thresholds written in advance and no reading on the day it was
 ## 2026-12-19 (EN), A full buffer hides a dead writer for a week
 
 The queue held seven days of posts, so when the daily writer stopped after 11-26 the channel kept publishing until 12-02 and looked healthy. Then it was silent for about two and a half weeks. A buffer buys time only if something watches the writer, not just the channel, and uses that week to act.
+
+## 2026-12-26 (HE), A pre-written threshold forces an honest "barely"
+
+Writing the threshold (27) before the read meant the 27.8 result had to be reported as passing, and the small margin had to be reported with it. Without the number written first, 27.8 would have been easy to describe as "recovered" or as "still weak" depending on mood. The topics list also turned out to be missing a block of items logged a week earlier, which only a recount (not trusting the log line) caught.

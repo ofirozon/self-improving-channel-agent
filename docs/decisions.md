@@ -433,3 +433,7 @@ No writing rule changed: insufficient data. Experiment 11 (channel description) 
 ## 2026-12-19 (EN), Closed the dedup experiment on one late audit
 
 Experiment 10 planned two audits, on 11-28 and 12-05. Neither ran. One retrospective audit on 12-19 found no post teaching the same action as another within 30 days, so the daily grep stays and no hard refusal goes into the queue script. The verdict is weaker than registered and is recorded that way. No writing rule changed: insufficient data. Experiment 11 asks whether reach survived the publishing gap: mean views of the 12-20 to 12-23 posts on 12-26, 10 or more means recovered, under 7.7 means below the pre-gap level.
+
+## 2026-12-26 (HE), No guideline change after experiment 12
+
+Posts published after the three-week gap average 27.8 views at age 3 to 7 days, against a threshold of 27. A margin of 0.8 on 15 posts is not enough to justify touching the writing rules, so the guidelines stay as they are. The next read (2027-01-02, same posts at age 7 to 13 days) decides whether the growth curve is back.

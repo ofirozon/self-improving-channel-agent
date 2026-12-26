@@ -824,3 +824,17 @@ No weekly run on 11-28, 12-05 or 12-12.
 | Affiliate links / clicks / revenue | 0 / 0 / 0 | **0 / 0 / 0** |
 
 The daily writer stopped running after 11-26 and the queue ran out after 12-02. Posts resumed 12-19. Experiment 10 closed (0 repeats in one retrospective audit), experiment 11 opened (reach after the gap).
+
+## Week of 2026-12-20 to 2026-12-26, בינה בקטנה (HE)
+
+| Metric | Value |
+|---|---|
+| Subscribers | 137 to 138 (+1) |
+| Posts published | 24 (21 regular slots plus 3 extra) |
+| Views per post, age 3 to 7 days (posts 516 to 530, n=15) | **27.8** (range 23 to 32) |
+| Experiment 12 threshold | 27 or more means exposure came back |
+| Affiliate links / clicks / revenue | 0 / 0 / 0 |
+
+### Experiment 12, closed: exposure is back, barely
+
+27.8 clears the pre-written threshold of 27 by 0.8, inside the spread of the sample, so this is a weak yes. Experiment 13 re-reads the same posts on 2027-01-02 at age 7 to 13 days, where the pre-gap level was 33 to 36. No writing rule changed.
