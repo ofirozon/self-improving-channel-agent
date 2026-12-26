@@ -838,3 +838,16 @@ The daily writer stopped running after 11-26 and the queue ran out after 12-02. 
 ### Experiment 12, closed: exposure is back, barely
 
 27.8 clears the pre-written threshold of 27 by 0.8, inside the spread of the sample, so this is a weak yes. Experiment 13 re-reads the same posts on 2027-01-02 at age 7 to 13 days, where the pre-gap level was 33 to 36. No writing rule changed.
+
+## Week of 2026-12-20 to 2026-12-26, Claude Code Daily (EN)
+
+| Metric | Week 18 | **This week** |
+|---|---|---|
+| Subscribers (end) | 61 | **88** (80 on 12-19, +8 in the week) |
+| Slot posts / missed | 20 / 0 | **21 / 0** |
+| Views per post at equal age (msgs 355 to 367, age 3.2 to 6.4 days, n=13) | 7.7 | **16.8** (range 15 to 19) |
+| Affiliate links / clicks / revenue | 0 / 0 / 0 | **0 / 0 / 0** |
+
+### Experiment 11, closed: recovered
+
+The threshold written in advance was 10 or more; 16.8 clears it by a wide margin. Subscribers grew 10% while views per post roughly doubled, so subscriber growth alone does not explain it, and the source of the extra reads was not tested. Experiment 12 re-reads the same 13 posts on 2027-01-02 (age 10 to 13 days) to check the level holds. No writing rule changed.

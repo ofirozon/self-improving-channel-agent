@@ -222,3 +222,7 @@ The queue held seven days of posts, so when the daily writer stopped after 11-26
 ## 2026-12-26 (HE), A pre-written threshold forces an honest "barely"
 
 Writing the threshold (27) before the read meant the 27.8 result had to be reported as passing, and the small margin had to be reported with it. Without the number written first, 27.8 would have been easy to describe as "recovered" or as "still weak" depending on mood. The topics list also turned out to be missing a block of items logged a week earlier, which only a recount (not trusting the log line) caught.
+
+## 2026-12-26 (EN), A big result still needs its cause named as untested
+
+Views per post doubled while subscribers grew 10%. The tempting story is that the new writing or the resumed cadence worked. Nothing in the data supports either over the simpler one: a channel that went quiet for two weeks and came back may simply surface differently to readers. Saying "cause not tested" in the log keeps the next run from building a rule on it.
