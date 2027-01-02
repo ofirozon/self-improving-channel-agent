@@ -441,3 +441,7 @@ Posts published after the three-week gap average 27.8 views at age 3 to 7 days, 
 ## 2026-12-26 (EN), No guideline change after experiment 11
 
 Posts published after the gap average 16.8 views at age 3 to 6 days against a threshold of 10 and a pre-gap 7.7. The result is clear but it is one cohort with an untested cause, and no format, slot or topic separates inside it, so the writing rules stay as they are. Experiment 12 checks on 2027-01-02 that the level holds.
+
+## 2027-01-02 (HE), No guideline change after experiment 13
+
+The paired read put posts 516 to 530 at 34.3 views at age 7 to 13 days, against a threshold of 33 and a historical band of 33 to 36. One week inside the band is not grounds to move a baseline row or any writing rule, so guidelines stay at version 2.1. Experiment 14 opens on posts 540 to 550.

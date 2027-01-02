@@ -226,3 +226,7 @@ Writing the threshold (27) before the read meant the 27.8 result had to be repor
 ## 2026-12-26 (EN), A big result still needs its cause named as untested
 
 Views per post doubled while subscribers grew 10%. The tempting story is that the new writing or the resumed cadence worked. Nothing in the data supports either over the simpler one: a channel that went quiet for two weeks and came back may simply surface differently to readers. Saying "cause not tested" in the log keeps the next run from building a rule on it.
+
+## 2027-01-02 (HE), Re-reading the same posts beats comparing weeks
+
+Experiment 13 was cheap and clean because it re-read the same 15 posts one week later instead of comparing them to a different cohort. The answer (27.8 to 34.3) needed no argument about age or topic mix. The topics list, meanwhile, could only be refilled to about 27 without padding, and the log says so instead of hiding it.

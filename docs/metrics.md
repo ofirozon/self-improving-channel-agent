@@ -851,3 +851,22 @@ The daily writer stopped running after 11-26 and the queue ran out after 12-02. 
 ### Experiment 11, closed: recovered
 
 The threshold written in advance was 10 or more; 16.8 clears it by a wide margin. Subscribers grew 10% while views per post roughly doubled, so subscriber growth alone does not explain it, and the source of the extra reads was not tested. Experiment 12 re-reads the same 13 posts on 2027-01-02 (age 10 to 13 days) to check the level holds. No writing rule changed.
+
+## Week of 2026-12-27 to 2027-01-02, בינה בקטנה (HE)
+
+| Metric | Value |
+|---|---|
+| Subscribers | 138 to 139 (+1) |
+| Posts published | 24 |
+| Views per post, age 7 to 13 days (posts 516 to 530, n=15) | **34.3** (range 27 to 39), paired from 27.8 on 12-26 |
+| Views per post, age 3 to 7 days (posts 540 to 550, n=11) | **31.1** (range 26 to 35) |
+| Experiment 13 threshold | 33 or more means the accumulation is back |
+| Affiliate links / clicks / revenue | 0 / 0 / 0 |
+
+### Experiment 13, closed: accumulation is back
+
+The same 15 posts went from 27.8 to 34.3 in a week (+23%), inside the historical 33 to 36 band for that age. The cause of the recovery after three quiet weeks was not tested. Experiment 14 re-reads posts 540 to 550 on 2027-01-09.
+
+### Honesty check, month 4+
+
+166 days since the first post, 139 subscribers, zero affiliate clicks and zero revenue. As an income experiment it does not work. The standing proposal is to drop the affiliate part and keep the channel as a content asset, or stop.
