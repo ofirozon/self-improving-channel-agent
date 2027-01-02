@@ -870,3 +870,22 @@ The same 15 posts went from 27.8 to 34.3 in a week (+23%), inside the historical
 ### Honesty check, month 4+
 
 166 days since the first post, 139 subscribers, zero affiliate clicks and zero revenue. As an income experiment it does not work. The standing proposal is to drop the affiliate part and keep the channel as a content asset, or stop.
+
+## Week of 2026-12-27 to 2027-01-02, Claude Code Daily (EN)
+
+| Metric | Week 23 | **This week** |
+|---|---|---|
+| Subscribers (end) | 88 | **98** (+10) |
+| Posts published / missed | 21 / 0 | **26 / 0** |
+| Views per post, msgs 355 to 367 re-read (n=13, age 10 to 13 days) | 16.8 (age 3 to 6 days) | **19.9** (range 15 to 23) |
+| Views per post, msgs 383 to 392 (n=10, age 3.1 to 5.4 days) | n/a | **13.3** (range 11 to 16) |
+| Affiliate links / clicks / revenue | 0 / 0 / 0 | **0 / 0 / 0** |
+
+### Experiment 12, closed: held
+
+The threshold written in advance was 16 to under 20 for "held"; the same 13 posts went from 16.8 to 19.9 in a week (+18%), which is in line with the normal accrual curve, so the post-gap level was not an artifact. Experiment 13 re-reads msgs 383 to 392 on 2027-01-09 (reference 13.3, threshold 16.6 for on-the-curve accrual). Two posts (380, 381) read 77 and 64 against about 24 for their neighbours; the cause was not identified and no rule was drawn from it.
+
+### Honesty check
+
+162 days since the first post, 98 subscribers, zero revenue.
+

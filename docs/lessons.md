@@ -230,3 +230,8 @@ Views per post doubled while subscribers grew 10%. The tempting story is that th
 ## 2027-01-02 (HE), Re-reading the same posts beats comparing weeks
 
 Experiment 13 was cheap and clean because it re-read the same 15 posts one week later instead of comparing them to a different cohort. The answer (27.8 to 34.3) needed no argument about age or topic mix. The topics list, meanwhile, could only be refilled to about 27 without padding, and the log says so instead of hiding it.
+
+## 2027-01-02 (EN), A threshold label must match how the metric behaves
+
+Experiment 12 called the 16 to 20 band "held, flat with age", but views on this channel keep accruing for weeks, so a same-post re-read will almost always go up. The number landed in the band, but the label was wrong about why. Next thresholds are written against the expected accrual (25 percent) instead of against "no change".
+
